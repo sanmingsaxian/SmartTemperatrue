@@ -32,7 +32,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -52,7 +52,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/git"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/git"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/git"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/git"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/git"
       - "/home/kali/esp-idf-v5.4.5/tools/git"
     found: "/usr/bin/git"
     search_context:
@@ -66,7 +66,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -106,7 +106,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -126,7 +126,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/uname"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/uname"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/uname"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/uname"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/uname"
       - "/home/kali/esp-idf-v5.4.5/tools/uname"
     found: "/usr/bin/uname"
     search_context:
@@ -140,7 +140,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -191,7 +191,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -211,7 +211,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/gmake"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/gmake"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/gmake"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/gmake"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/gmake"
       - "/home/kali/esp-idf-v5.4.5/tools/gmake"
     found: "/usr/bin/gmake"
     search_context:
@@ -225,7 +225,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -266,7 +266,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -295,7 +295,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -345,7 +345,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -420,7 +420,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -442,7 +442,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -484,7 +484,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -506,7 +506,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -548,7 +548,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -570,7 +570,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -612,7 +612,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -634,7 +634,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -676,7 +676,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -698,7 +698,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -740,7 +740,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -762,7 +762,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -804,7 +804,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -826,7 +826,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -868,7 +868,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -890,7 +890,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -932,7 +932,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -952,7 +952,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-dlltool"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-dlltool"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-dlltool"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-dlltool"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-dlltool"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-dlltool"
       - "/usr/bin/riscv32-esp-elf-dlltool"
       - "/usr/local/sbin/riscv32-esp-elf-dlltool"
@@ -971,7 +971,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/dlltool"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/dlltool"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/dlltool"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/dlltool"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/dlltool"
       - "/home/kali/esp-idf-v5.4.5/tools/dlltool"
       - "/usr/bin/dlltool"
       - "/usr/local/sbin/dlltool"
@@ -993,7 +993,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1035,7 +1035,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1057,7 +1057,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1099,7 +1099,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1119,7 +1119,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-tapi"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-tapi"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-tapi"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-tapi"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-tapi"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-tapi"
       - "/usr/bin/riscv32-esp-elf-tapi"
       - "/usr/local/sbin/riscv32-esp-elf-tapi"
@@ -1138,7 +1138,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/tapi"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/tapi"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/tapi"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/tapi"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/tapi"
       - "/home/kali/esp-idf-v5.4.5/tools/tapi"
       - "/usr/bin/tapi"
       - "/usr/local/sbin/tapi"
@@ -1160,7 +1160,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1204,7 +1204,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1224,7 +1224,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar-14.2"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar-14.2"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar-14.2"
       - "/usr/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar-14.2"
@@ -1243,7 +1243,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar-14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar-14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar-14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar-14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar-14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar-14"
       - "/usr/bin/riscv32-esp-elf-gcc-ar-14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar-14"
@@ -1262,7 +1262,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar14"
       - "/usr/bin/riscv32-esp-elf-gcc-ar14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar14"
@@ -1284,7 +1284,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1328,7 +1328,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1348,7 +1348,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib-14.2"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib-14.2"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib-14.2"
@@ -1367,7 +1367,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib-14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib-14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib-14"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib-14"
@@ -1386,7 +1386,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib14"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib14"
@@ -1408,7 +1408,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1449,7 +1449,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1478,7 +1478,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1528,7 +1528,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1605,7 +1605,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1625,7 +1625,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar-14.2"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar-14.2"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar-14.2"
       - "/usr/bin/riscv32-esp-elf-gcc-ar-14.2"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar-14.2"
@@ -1644,7 +1644,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar-14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar-14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar-14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar-14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar-14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar-14"
       - "/usr/bin/riscv32-esp-elf-gcc-ar-14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar-14"
@@ -1663,7 +1663,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar14"
       - "/usr/bin/riscv32-esp-elf-gcc-ar14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar14"
@@ -1685,7 +1685,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1729,7 +1729,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1749,7 +1749,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib-14.2"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib-14.2"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib-14.2"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib-14.2"
@@ -1768,7 +1768,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib-14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib-14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib-14"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib-14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib-14"
@@ -1787,7 +1787,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib14"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib14"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib14"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib14"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib14"
@@ -1809,7 +1809,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1850,7 +1850,7 @@ events:
       - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1879,7 +1879,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -1937,7 +1937,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -1957,7 +1957,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar-"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar-"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar-"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar-"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar-"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar-"
       - "/usr/bin/riscv32-esp-elf-gcc-ar-"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar-"
@@ -1976,7 +1976,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ar-"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ar-"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ar-"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ar-"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ar-"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ar-"
       - "/usr/bin/riscv32-esp-elf-gcc-ar-"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ar-"
@@ -1998,7 +1998,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -2042,7 +2042,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/"
       - "/home/kali/esp-idf-v5.4.5/tools/"
       - "/usr/bin/"
       - "/usr/local/sbin/"
@@ -2062,7 +2062,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib-"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib-"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib-"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib-"
@@ -2081,7 +2081,7 @@ events:
       - "/home/kali/espidf/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin/riscv32-esp-elf-gcc-ranlib-"
-      - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/riscv32-esp-elf-gcc-ranlib-"
+      - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/home/kali/esp-idf-v5.4.5/tools/riscv32-esp-elf-gcc-ranlib-"
       - "/usr/bin/riscv32-esp-elf-gcc-ranlib-"
       - "/usr/local/sbin/riscv32-esp-elf-gcc-ranlib-"
@@ -2103,7 +2103,7 @@ events:
         - "/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin"
         - "/home/kali/espidf/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin"
         - "/home/kali/espidf/tools/openocd-esp32/v0.12.0-esp32-20260831/openocd-esp32/bin"
-        - "/home/kali/espidf/python_env/idf5.4_py3.13_env/bin"
+        - "/home/kali/espidf/python_env/idf5.4_py3.14_env/bin"
         - "/home/kali/esp-idf-v5.4.5/tools"
         - "/usr/bin"
         - "/usr/local/sbin"
@@ -2124,8 +2124,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1"
-      binary: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1"
+      source: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw"
+      binary: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "-march=rv32imc_zicsr_zifencei "
@@ -2136,14 +2136,14 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1'
+        Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f52a9/fast
-        gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1'
-        /usr/bin/gmake  -f CMakeFiles/cmTC_f52a9.dir/build.make CMakeFiles/cmTC_f52a9.dir/build
-        gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1'
-        Building C object CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj
-        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4a968/fast
+        gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4a968.dir/build.make CMakeFiles/cmTC_4a968.dir/build
+        gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw'
+        Building C object CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj
+        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc
         Target: riscv32-esp-elf
@@ -2151,8 +2151,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) 
-        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_f52a9.dir/'
-         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1 -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_f52a9.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccYazbAG.s
+        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_4a968.dir/'
+         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1 -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_4a968.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccRX3pgw.s
         GNU C17 (crosstool-NG esp-14.2.0_20260121) version 14.2.0 (riscv32-esp-elf)
         	compiled by GNU C version 6.3.0 20170516, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -2169,14 +2169,14 @@ events:
          /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/include
         End of search list.
         Compiler executable checksum: 1914d15d2a2e58a2d719d1d8410a1229
-        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_f52a9.dir/'
-         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj /tmp/ccYazbAG.s
+        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_4a968.dir/'
+         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj /tmp/ccRX3pgw.s
         GNU assembler version 2.43.1 (riscv32-esp-elf) using BFD version (crosstool-NG esp-14.2.0_20260121) 2.43.1
         COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/
         LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/
-        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_f52a9
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f52a9.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_4a968
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4a968.dir/link.txt --verbose=1
         Using built-in specs.
         Reading specs from /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/nosys.specs
         rename spec link_gcc_c_sequence to nosys_link_gcc_c_sequence
@@ -2189,13 +2189,13 @@ events:
         gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) 
         COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/
         LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/
-        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_f52a9' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_f52a9.'
-         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccgphFF5.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_f52a9 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group
+        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_4a968' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_4a968.'
+         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccgsUCUG.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_4a968 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group
         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld: warning: cannot find entry symbol _start; defaulting to 000100b4
-        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_f52a9' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_f52a9.'
-        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj -o cmTC_f52a9
-        gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1'
-        gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1'
+        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_4a968' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_4a968.'
+        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj -o cmTC_4a968
+        gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw'
+        gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw'
         
       exitCode: 0
   -
@@ -2230,14 +2230,14 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1']
+        ignore line: [Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f52a9/fast]
-        ignore line: [gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1']
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_f52a9.dir/build.make CMakeFiles/cmTC_f52a9.dir/build]
-        ignore line: [gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1']
-        ignore line: [Building C object CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj]
-        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4a968/fast]
+        ignore line: [gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw']
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_4a968.dir/build.make CMakeFiles/cmTC_4a968.dir/build]
+        ignore line: [gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw']
+        ignore line: [Building C object CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc]
         ignore line: [Target: riscv32-esp-elf]
@@ -2245,8 +2245,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_f52a9.dir/']
-        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1 -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_f52a9.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccYazbAG.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_4a968.dir/']
+        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1 -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_4a968.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccRX3pgw.s]
         ignore line: [GNU C17 (crosstool-NG esp-14.2.0_20260121) version 14.2.0 (riscv32-esp-elf)]
         ignore line: [	compiled by GNU C version 6.3.0 20170516  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -2263,14 +2263,14 @@ events:
         ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 1914d15d2a2e58a2d719d1d8410a1229]
-        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_f52a9.dir/']
-        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj /tmp/ccYazbAG.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_4a968.dir/']
+        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj /tmp/ccRX3pgw.s]
         ignore line: [GNU assembler version 2.43.1 (riscv32-esp-elf) using BFD version (crosstool-NG esp-14.2.0_20260121) 2.43.1]
         ignore line: [COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/]
         ignore line: [LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_f52a9]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f52a9.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_4a968]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4a968.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [Reading specs from /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/nosys.specs]
         ignore line: [rename spec link_gcc_c_sequence to nosys_link_gcc_c_sequence]
@@ -2283,13 +2283,13 @@ events:
         ignore line: [gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) ]
         ignore line: [COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/]
         ignore line: [LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_f52a9' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_f52a9.']
-        link line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccgphFF5.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_f52a9 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group]
+        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_4a968' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_4a968.']
+        link line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccgsUCUG.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_4a968 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group]
           arg [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccgphFF5.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccgsUCUG.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
           arg [-plugin-opt=-pass-through=-lnosys] ==> ignore
@@ -2302,7 +2302,7 @@ events:
           arg [-melf32lriscv] ==> ignore
           arg [-X] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_f52a9] ==> ignore
+          arg [cmTC_4a968] ==> ignore
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32]
@@ -2311,7 +2311,7 @@ events:
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib]
-          arg [CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [-lc] ==> lib [c]
           arg [-lnosys] ==> lib [nosys]
@@ -2324,10 +2324,10 @@ events:
           arg [--end-group] ==> ignore
         ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld: warning: cannot find entry symbol _start]
         ignore line: [ defaulting to 000100b4]
-        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_f52a9' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_f52a9.']
-        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_f52a9.dir/CMakeCCompilerABI.c.obj -o cmTC_f52a9]
-        ignore line: [gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1']
-        ignore line: [gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-u1vqs1']
+        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_4a968' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_4a968.']
+        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_4a968.dir/CMakeCCompilerABI.c.obj -o cmTC_4a968]
+        ignore line: [gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw']
+        ignore line: [gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-Hqj6aw']
         ignore line: []
         ignore line: []
         collapse library dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32] ==> [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32]
@@ -2354,8 +2354,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx"
-      binary: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx"
+      source: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX"
+      binary: "/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "-march=rv32imc_zicsr_zifencei "
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2367,14 +2367,14 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx'
+        Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_458fd/fast
-        gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx'
-        /usr/bin/gmake  -f CMakeFiles/cmTC_458fd.dir/build.make CMakeFiles/cmTC_458fd.dir/build
-        gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx'
-        Building CXX object CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj
-        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c21d1/fast
+        gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c21d1.dir/build.make CMakeFiles/cmTC_c21d1.dir/build
+        gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX'
+        Building CXX object CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj
+        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++
         Target: riscv32-esp-elf
@@ -2382,8 +2382,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) 
-        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_458fd.dir/'
-         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1plus -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_458fd.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccV0qy7a.s
+        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_c21d1.dir/'
+         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1plus -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c21d1.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccLrz0ZR.s
         GNU C++17 (crosstool-NG esp-14.2.0_20260121) version 14.2.0 (riscv32-esp-elf)
         	compiled by GNU C version 6.3.0 20170516, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -2406,14 +2406,14 @@ events:
          /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/include
         End of search list.
         Compiler executable checksum: 8e37679a79a2530e1de460d48f55823e
-        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_458fd.dir/'
-         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccV0qy7a.s
+        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_c21d1.dir/'
+         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccLrz0ZR.s
         GNU assembler version 2.43.1 (riscv32-esp-elf) using BFD version (crosstool-NG esp-14.2.0_20260121) 2.43.1
         COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/
         LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/
-        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_458fd
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_458fd.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_c21d1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c21d1.dir/link.txt --verbose=1
         Using built-in specs.
         Reading specs from /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/nosys.specs
         rename spec link_gcc_c_sequence to nosys_link_gcc_c_sequence
@@ -2426,13 +2426,13 @@ events:
         gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) 
         COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/
         LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/
-        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_458fd' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_458fd.'
-         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2GU47K.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_458fd -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj -lstdc++ -lm -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group
+        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_c21d1' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_c21d1.'
+         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cchIXNqX.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_c21d1 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj -lstdc++ -lm -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group
         /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld: warning: cannot find entry symbol _start; defaulting to 000100b4
-        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_458fd' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_458fd.'
-        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++ -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_458fd
-        gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx'
-        gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx'
+        COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_c21d1' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_c21d1.'
+        /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++ -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_c21d1
+        gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX'
+        gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX'
         
       exitCode: 0
   -
@@ -2473,14 +2473,14 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx']
+        ignore line: [Change Dir: '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_458fd/fast]
-        ignore line: [gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx']
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_458fd.dir/build.make CMakeFiles/cmTC_458fd.dir/build]
-        ignore line: [gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx']
-        ignore line: [Building CXX object CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj]
-        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c21d1/fast]
+        ignore line: [gmake[3]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX']
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_c21d1.dir/build.make CMakeFiles/cmTC_c21d1.dir/build]
+        ignore line: [gmake[4]: Entering directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX']
+        ignore line: [Building CXX object CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++   -march=rv32imc_zicsr_zifencei     -v -o CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++]
         ignore line: [Target: riscv32-esp-elf]
@@ -2488,8 +2488,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_458fd.dir/']
-        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1plus -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_458fd.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccV0qy7a.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_c21d1.dir/']
+        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/cc1plus -quiet -v -imultilib rv32imc_zicsr_zifencei/ilp32 -iprefix /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/ -isysroot /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf /usr/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c21d1.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o /tmp/ccLrz0ZR.s]
         ignore line: [GNU C++17 (crosstool-NG esp-14.2.0_20260121) version 14.2.0 (riscv32-esp-elf)]
         ignore line: [	compiled by GNU C version 6.3.0 20170516  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -2512,14 +2512,14 @@ events:
         ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 8e37679a79a2530e1de460d48f55823e]
-        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_458fd.dir/']
-        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccV0qy7a.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_c21d1.dir/']
+        ignore line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/as -v --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccLrz0ZR.s]
         ignore line: [GNU assembler version 2.43.1 (riscv32-esp-elf) using BFD version (crosstool-NG esp-14.2.0_20260121) 2.43.1]
         ignore line: [COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/]
         ignore line: [LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_458fd]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_458fd.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imc_zicsr_zifencei' '-v' '-o' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_c21d1]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c21d1.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [Reading specs from /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/nosys.specs]
         ignore line: [rename spec link_gcc_c_sequence to nosys_link_gcc_c_sequence]
@@ -2532,13 +2532,13 @@ events:
         ignore line: [gcc version 14.2.0 (crosstool-NG esp-14.2.0_20260121) ]
         ignore line: [COMPILER_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/]
         ignore line: [LIBRARY_PATH=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/:/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_458fd' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_458fd.']
-        link line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc2GU47K.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_458fd -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj -lstdc++ -lm -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group]
+        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_c21d1' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_c21d1.']
+        link line: [ /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2 -plugin /home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so -plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cchIXNqX.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lnosys --sysroot=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf -melf32lriscv -X -o cmTC_c21d1 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0 -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib -L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj -lstdc++ -lm -lgcc -lc -lnosys -lc -lgcc --start-group -lgcc -lc -lnosys --end-group]
           arg [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../libexec/gcc/riscv32-esp-elf/14.2.0/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cc2GU47K.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cchIXNqX.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
           arg [-plugin-opt=-pass-through=-lnosys] ==> ignore
@@ -2551,7 +2551,7 @@ events:
           arg [-melf32lriscv] ==> ignore
           arg [-X] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_458fd] ==> ignore
+          arg [cmTC_c21d1] ==> ignore
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib/rv32imc_zicsr_zifencei/ilp32]
@@ -2560,7 +2560,7 @@ events:
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/lib]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/lib]
           arg [-L/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib] ==> dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../riscv32-esp-elf/usr/lib]
-          arg [CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc] ==> lib [gcc]
@@ -2575,10 +2575,10 @@ events:
           arg [--end-group] ==> ignore
         ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/../../../../riscv32-esp-elf/bin/ld: warning: cannot find entry symbol _start]
         ignore line: [ defaulting to 000100b4]
-        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_458fd' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_458fd.']
-        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++ -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_458fd.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_458fd]
-        ignore line: [gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx']
-        ignore line: [gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-pFrORx']
+        ignore line: [COLLECT_GCC_OPTIONS='-nostartfiles' '-march=rv32imc_zicsr_zifencei' '-specs=nosys.specs' '-v' '-o' 'cmTC_c21d1' '-mabi=ilp32' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'cmTC_c21d1.']
+        ignore line: [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++ -march=rv32imc_zicsr_zifencei   -nostartfiles -march=rv32imc_zicsr_zifencei --specs=nosys.specs  -v CMakeFiles/cmTC_c21d1.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_c21d1]
+        ignore line: [gmake[4]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX']
+        ignore line: [gmake[3]: Leaving directory '/home/kali/codes/esp/SmTm/build/bootloader/CMakeFiles/CMakeScratch/TryCompile-2pWYNX']
         ignore line: []
         ignore line: []
         collapse library dir [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32] ==> [/home/kali/espidf/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/lib/gcc/riscv32-esp-elf/14.2.0/rv32imc_zicsr_zifencei/ilp32]

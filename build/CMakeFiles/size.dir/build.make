@@ -67,7 +67,7 @@ include CMakeFiles/size.dir/compiler_depend.make
 include CMakeFiles/size.dir/progress.make
 
 CMakeFiles/size: SmTm.map
-	/usr/bin/cmake -D "IDF_SIZE_TOOL=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python;-m;esp_idf_size" -D MAP_FILE=/home/kali/codes/esp/SmTm/build/SmTm.map -D OUTPUT_JSON= -P /home/kali/esp-idf-v5.4.5/tools/cmake/run_size_tool.cmake
+	/usr/bin/cmake -D "IDF_SIZE_TOOL=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python;-m;esp_idf_size" -D MAP_FILE=/home/kali/codes/esp/SmTm/build/SmTm.map -D OUTPUT_JSON= -P /home/kali/esp-idf-v5.4.5/tools/cmake/run_size_tool.cmake
 
 CMakeFiles/size.dir/codegen:
 .PHONY : CMakeFiles/size.dir/codegen

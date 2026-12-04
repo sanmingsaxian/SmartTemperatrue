@@ -67,7 +67,7 @@ include esp-idf/efuse/CMakeFiles/efuse_test_table.dir/compiler_depend.make
 include esp-idf/efuse/CMakeFiles/efuse_test_table.dir/progress.make
 
 esp-idf/efuse/CMakeFiles/efuse_test_table:
-	cd /home/kali/codes/esp/SmTm/build/esp-idf/efuse && /home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/efuse/efuse_table_gen.py /home/kali/esp-idf-v5.4.5/components/efuse/test/esp_efuse_test_table.csv -t esp32c3 --max_blk_len 256
+	cd /home/kali/codes/esp/SmTm/build/esp-idf/efuse && /home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/efuse/efuse_table_gen.py /home/kali/esp-idf-v5.4.5/components/efuse/test/esp_efuse_test_table.csv -t esp32c3 --max_blk_len 256
 
 esp-idf/efuse/CMakeFiles/efuse_test_table.dir/codegen:
 .PHONY : esp-idf/efuse/CMakeFiles/efuse_test_table.dir/codegen

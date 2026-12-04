@@ -67,7 +67,7 @@ include CMakeFiles/uf2-app.dir/compiler_depend.make
 include CMakeFiles/uf2-app.dir/progress.make
 
 CMakeFiles/uf2-app:
-	/usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "UF2_CMD=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python;/home/kali/esp-idf-v5.4.5/tools/mkuf2.py;write;--chip;esp32c3" -D "UF2_ARGS=--json;/home/kali/codes/esp/SmTm/build/bootloader/flasher_args.json;-o;/home/kali/codes/esp/SmTm/build/bootloader/uf2-app.bin;--bin;app" -P /home/kali/esp-idf-v5.4.5/tools/cmake/run_uf2_cmds.cmake
+	/usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "UF2_CMD=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python;/home/kali/esp-idf-v5.4.5/tools/mkuf2.py;write;--chip;esp32c3" -D "UF2_ARGS=--json;/home/kali/codes/esp/SmTm/build/bootloader/flasher_args.json;-o;/home/kali/codes/esp/SmTm/build/bootloader/uf2-app.bin;--bin;app" -P /home/kali/esp-idf-v5.4.5/tools/cmake/run_uf2_cmds.cmake
 
 CMakeFiles/uf2-app.dir/codegen:
 .PHONY : CMakeFiles/uf2-app.dir/codegen

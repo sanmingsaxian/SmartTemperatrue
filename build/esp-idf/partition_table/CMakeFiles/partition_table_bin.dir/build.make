@@ -72,10 +72,10 @@ esp-idf/partition_table/CMakeFiles/partition_table_bin: partition_table/partitio
 partition_table/partition-table.bin: /home/kali/esp-idf-v5.4.5/components/partition_table/partitions_singleapp.csv
 partition_table/partition-table.bin: /home/kali/esp-idf-v5.4.5/components/partition_table/gen_esp32part.py
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/kali/codes/esp/SmTm/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating ../../partition_table/partition-table.bin"
-	cd /home/kali/codes/esp/SmTm/build/esp-idf/partition_table && /home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/gen_esp32part.py -q --offset 0x8000 --flash-size 2MB -- /home/kali/esp-idf-v5.4.5/components/partition_table/partitions_singleapp.csv /home/kali/codes/esp/SmTm/build/partition_table/partition-table.bin
+	cd /home/kali/codes/esp/SmTm/build/esp-idf/partition_table && /home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/gen_esp32part.py -q --offset 0x8000 --flash-size 2MB -- /home/kali/esp-idf-v5.4.5/components/partition_table/partitions_singleapp.csv /home/kali/codes/esp/SmTm/build/partition_table/partition-table.bin
 	cd /home/kali/codes/esp/SmTm/build/esp-idf/partition_table && /usr/bin/cmake -E echo "Partition table binary generated. Contents:"
 	cd /home/kali/codes/esp/SmTm/build/esp-idf/partition_table && /usr/bin/cmake -E echo "*******************************************************************************"
-	cd /home/kali/codes/esp/SmTm/build/esp-idf/partition_table && /home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/gen_esp32part.py -q --offset 0x8000 --flash-size 2MB -- /home/kali/codes/esp/SmTm/build/partition_table/partition-table.bin
+	cd /home/kali/codes/esp/SmTm/build/esp-idf/partition_table && /home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/gen_esp32part.py -q --offset 0x8000 --flash-size 2MB -- /home/kali/codes/esp/SmTm/build/partition_table/partition-table.bin
 	cd /home/kali/codes/esp/SmTm/build/esp-idf/partition_table && /usr/bin/cmake -E echo "*******************************************************************************"
 
 esp-idf/partition_table/CMakeFiles/partition_table_bin.dir/codegen:

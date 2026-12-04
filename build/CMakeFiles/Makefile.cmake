@@ -7,6 +7,8 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
+  "/home/kali/codes/esp/SmTm/.git/HEAD"
+  "/home/kali/codes/esp/SmTm/.git/refs/heads/main"
   "/home/kali/codes/esp/SmTm/CMakeLists.txt"
   "CMakeFiles/4.3.3/CMakeASMCompiler.cmake"
   "CMakeFiles/4.3.3/CMakeCCompiler.cmake"
@@ -385,6 +387,9 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "CMakeFiles/4.3.3/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.3.3/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.3.3/CMakeASMCompiler.cmake"
+  "CMakeFiles/git-data/HEAD"
+  "CMakeFiles/git-data/grabRef.cmake"
+  "CMakeFiles/git-data/head-ref"
   "config.env"
   "bootloader-prefix/tmp/bootloader-mkdirs.cmake"
   "bootloader-prefix/src/bootloader-stamp/bootloader-source_dirinfo.txt"

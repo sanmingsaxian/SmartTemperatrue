@@ -70,7 +70,7 @@ CMakeFiles/gen_project_binary: .bin_timestamp
 
 .bin_timestamp: SmTm.elf
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/kali/codes/esp/SmTm/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating binary image from built executable"
-	/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py --chip esp32c3 elf2image --flash_mode dio --flash_freq 80m --flash_size 2MB --elf-sha256-offset 0xb0 --min-rev 3 --min-rev-full 3 --max-rev-full 199 -o /home/kali/codes/esp/SmTm/build/SmTm.bin /home/kali/codes/esp/SmTm/build/SmTm.elf
+	/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py --chip esp32c3 elf2image --flash_mode dio --flash_freq 80m --flash_size 2MB --elf-sha256-offset 0xb0 --min-rev 3 --min-rev-full 3 --max-rev-full 199 -o /home/kali/codes/esp/SmTm/build/SmTm.bin /home/kali/codes/esp/SmTm/build/SmTm.elf
 	/usr/bin/cmake -E echo "Generated /home/kali/codes/esp/SmTm/build/SmTm.bin"
 	/usr/bin/cmake -E md5sum /home/kali/codes/esp/SmTm/build/SmTm.bin > /home/kali/codes/esp/SmTm/build/.bin_timestamp
 

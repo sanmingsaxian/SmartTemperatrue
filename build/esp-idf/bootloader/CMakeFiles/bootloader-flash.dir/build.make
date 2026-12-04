@@ -67,7 +67,7 @@ include esp-idf/bootloader/CMakeFiles/bootloader-flash.dir/compiler_depend.make
 include esp-idf/bootloader/CMakeFiles/bootloader-flash.dir/progress.make
 
 esp-idf/bootloader/CMakeFiles/bootloader-flash:
-	cd /home/kali/esp-idf-v5.4.5/components/bootloader && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python;;/home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py;--chip;esp32c3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@bootloader-flash_args" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build -P /home/kali/esp-idf-v5.4.5/components/esptool_py/run_serial_tool.cmake
+	cd /home/kali/esp-idf-v5.4.5/components/bootloader && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python;;/home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py;--chip;esp32c3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@bootloader-flash_args" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build -P /home/kali/esp-idf-v5.4.5/components/esptool_py/run_serial_tool.cmake
 
 esp-idf/bootloader/CMakeFiles/bootloader-flash.dir/codegen:
 .PHONY : esp-idf/bootloader/CMakeFiles/bootloader-flash.dir/codegen

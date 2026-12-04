@@ -67,7 +67,7 @@ include CMakeFiles/monitor.dir/compiler_depend.make
 include CMakeFiles/monitor.dir/progress.make
 
 CMakeFiles/monitor:
-	cd /home/kali/esp-idf-v5.4.5/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python;-m;esp_idf_monitor" -D "SERIAL_TOOL_ARGS=--toolchain-prefix;riscv32-esp-elf-;;--target;esp32c3;;--revision;3;;--decode-panic;backtrace;;/home/kali/codes/esp/SmTm/build/SmTm.elf" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build -P run_serial_tool.cmake
+	cd /home/kali/esp-idf-v5.4.5/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python;-m;esp_idf_monitor" -D "SERIAL_TOOL_ARGS=--toolchain-prefix;riscv32-esp-elf-;;--target;esp32c3;;--revision;3;;--decode-panic;backtrace;;/home/kali/codes/esp/SmTm/build/SmTm.elf" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build -P run_serial_tool.cmake
 
 CMakeFiles/monitor.dir/codegen:
 .PHONY : CMakeFiles/monitor.dir/codegen

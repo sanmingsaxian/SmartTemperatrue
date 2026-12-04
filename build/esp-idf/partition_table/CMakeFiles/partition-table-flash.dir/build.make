@@ -67,7 +67,7 @@ include esp-idf/partition_table/CMakeFiles/partition-table-flash.dir/compiler_de
 include esp-idf/partition_table/CMakeFiles/partition-table-flash.dir/progress.make
 
 esp-idf/partition_table/CMakeFiles/partition-table-flash:
-	cd /home/kali/esp-idf-v5.4.5/components/partition_table && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python;;/home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py;--chip;esp32c3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@partition-table-flash_args" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build -P /home/kali/esp-idf-v5.4.5/components/esptool_py/run_serial_tool.cmake
+	cd /home/kali/esp-idf-v5.4.5/components/partition_table && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python;;/home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py;--chip;esp32c3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@partition-table-flash_args" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build -P /home/kali/esp-idf-v5.4.5/components/esptool_py/run_serial_tool.cmake
 
 esp-idf/partition_table/CMakeFiles/partition-table-flash.dir/codegen:
 .PHONY : esp-idf/partition_table/CMakeFiles/partition-table-flash.dir/codegen

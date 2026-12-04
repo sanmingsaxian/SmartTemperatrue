@@ -359,7 +359,7 @@ Mbed TLS_IS_TOP_LEVEL:STATIC=OFF
 Mbed TLS_SOURCE_DIR:STATIC=/home/kali/esp-idf-v5.4.5/components/mbedtls/mbedtls
 
 //No help, variable specified on the command line.
-PYTHON:UNINITIALIZED=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python
+PYTHON:UNINITIALIZED=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python
 
 //No help, variable specified on the command line.
 PYTHON_DEPS_CHECKED:UNINITIALIZED=1
@@ -606,7 +606,7 @@ C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS:INTERNAL=1
 //Details about finding Git
 FIND_PACKAGE_MESSAGE_DETAILS_Git:INTERNAL=[/usr/bin/git][v2.50.1()]
 //Details about finding Python3
-FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python][found components: Interpreter ][v3.13.12()]
+FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python][found components: Interpreter ][v3.14.7()]
 //Details about finding Threads
 FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
 //ADVANCED property for variable: GIT_EXECUTABLE
@@ -617,10 +617,10 @@ _GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/usr/local
 _Python3_Compiler_REASON_FAILURE:INTERNAL=
 //Development reason failure
 _Python3_Development_REASON_FAILURE:INTERNAL=
-_Python3_EXECUTABLE:INTERNAL=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python
+_Python3_EXECUTABLE:INTERNAL=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python
 //Python3 Properties
-_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;13;12;32;64;;;abi3;/usr/lib/python3.13;/home/kali/espidf/python_env/idf5.4_py3.13_env/lib/python3.13;/home/kali/espidf/python_env/idf5.4_py3.13_env/lib/python3.13/site-packages;/home/kali/espidf/python_env/idf5.4_py3.13_env/lib/python3.13/site-packages
-_Python3_INTERPRETER_SIGNATURE:INTERNAL=18e66d7fa746e1959a6e958440e66a0f
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;7;32;64;;;abi3;/usr/lib/python3.14;/home/kali/espidf/python_env/idf5.4_py3.14_env/lib/python3.14;/home/kali/espidf/python_env/idf5.4_py3.14_env/lib/python3.14/site-packages;/home/kali/espidf/python_env/idf5.4_py3.14_env/lib/python3.14/site-packages
+_Python3_INTERPRETER_SIGNATURE:INTERNAL=fd1df448d214f5c07e67e394a325dbce
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
 

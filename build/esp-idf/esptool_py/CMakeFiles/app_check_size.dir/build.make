@@ -67,7 +67,7 @@ include esp-idf/esptool_py/CMakeFiles/app_check_size.dir/compiler_depend.make
 include esp-idf/esptool_py/CMakeFiles/app_check_size.dir/progress.make
 
 esp-idf/esptool_py/CMakeFiles/app_check_size:
-	cd /home/kali/codes/esp/SmTm/build/esp-idf/esptool_py && /home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/kali/codes/esp/SmTm/build/partition_table/partition-table.bin /home/kali/codes/esp/SmTm/build/SmTm.bin
+	cd /home/kali/codes/esp/SmTm/build/esp-idf/esptool_py && /home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/kali/codes/esp/SmTm/build/partition_table/partition-table.bin /home/kali/codes/esp/SmTm/build/SmTm.bin
 
 esp-idf/esptool_py/CMakeFiles/app_check_size.dir/codegen:
 .PHONY : esp-idf/esptool_py/CMakeFiles/app_check_size.dir/codegen

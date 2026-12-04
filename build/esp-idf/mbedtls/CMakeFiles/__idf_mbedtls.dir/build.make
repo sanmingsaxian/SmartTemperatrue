@@ -76,7 +76,7 @@ x509_crt_bundle.S: /home/kali/esp-idf-v5.4.5/tools/cmake/scripts/data_file_embed
 
 esp-idf/mbedtls/x509_crt_bundle:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/kali/codes/esp/SmTm/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Generating x509_crt_bundle"
-	cd /home/kali/codes/esp/SmTm/build/esp-idf/mbedtls && /home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/mbedtls/esp_crt_bundle/gen_crt_bundle.py --input /home/kali/esp-idf-v5.4.5/components/mbedtls/esp_crt_bundle/cacrt_all.pem /home/kali/esp-idf-v5.4.5/components/mbedtls/esp_crt_bundle/cacrt_local.pem -q --max-certs 200
+	cd /home/kali/codes/esp/SmTm/build/esp-idf/mbedtls && /home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/mbedtls/esp_crt_bundle/gen_crt_bundle.py --input /home/kali/esp-idf-v5.4.5/components/mbedtls/esp_crt_bundle/cacrt_all.pem /home/kali/esp-idf-v5.4.5/components/mbedtls/esp_crt_bundle/cacrt_local.pem -q --max-certs 200
 
 esp-idf/mbedtls/CMakeFiles/__idf_mbedtls.dir/codegen:
 .PHONY : esp-idf/mbedtls/CMakeFiles/__idf_mbedtls.dir/codegen

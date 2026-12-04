@@ -67,8 +67,8 @@ include CMakeFiles/confserver.dir/compiler_depend.make
 include CMakeFiles/confserver.dir/progress.make
 
 CMakeFiles/confserver:
-	/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/tools/kconfig_new/prepare_kconfig_files.py --list-separator=semicolon --env-file /home/kali/codes/esp/SmTm/build/config.env
-	/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python -m kconfserver --env-file /home/kali/codes/esp/SmTm/build/config.env --kconfig /home/kali/esp-idf-v5.4.5/Kconfig --sdkconfig-rename /home/kali/esp-idf-v5.4.5/sdkconfig.rename --config /home/kali/codes/esp/SmTm/sdkconfig
+	/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/tools/kconfig_new/prepare_kconfig_files.py --list-separator=semicolon --env-file /home/kali/codes/esp/SmTm/build/config.env
+	/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python -m kconfserver --env-file /home/kali/codes/esp/SmTm/build/config.env --kconfig /home/kali/esp-idf-v5.4.5/Kconfig --sdkconfig-rename /home/kali/esp-idf-v5.4.5/sdkconfig.rename --config /home/kali/codes/esp/SmTm/sdkconfig
 
 CMakeFiles/confserver.dir/codegen:
 .PHONY : CMakeFiles/confserver.dir/codegen

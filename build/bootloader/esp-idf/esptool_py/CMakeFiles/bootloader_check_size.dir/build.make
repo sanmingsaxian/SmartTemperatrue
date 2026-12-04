@@ -67,7 +67,7 @@ include esp-idf/esptool_py/CMakeFiles/bootloader_check_size.dir/compiler_depend.
 include esp-idf/esptool_py/CMakeFiles/bootloader_check_size.dir/progress.make
 
 esp-idf/esptool_py/CMakeFiles/bootloader_check_size:
-	cd /home/kali/codes/esp/SmTm/build/bootloader/esp-idf/esptool_py && /home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/kali/codes/esp/SmTm/build/bootloader/bootloader.bin
+	cd /home/kali/codes/esp/SmTm/build/bootloader/esp-idf/esptool_py && /home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/kali/codes/esp/SmTm/build/bootloader/bootloader.bin
 
 esp-idf/esptool_py/CMakeFiles/bootloader_check_size.dir/codegen:
 .PHONY : esp-idf/esptool_py/CMakeFiles/bootloader_check_size.dir/codegen

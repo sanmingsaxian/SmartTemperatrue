@@ -67,7 +67,7 @@ include esp-idf/efuse/CMakeFiles/show-efuse-table.dir/compiler_depend.make
 include esp-idf/efuse/CMakeFiles/show-efuse-table.dir/progress.make
 
 esp-idf/efuse/CMakeFiles/show-efuse-table:
-	cd /home/kali/codes/esp/SmTm/build/bootloader/esp-idf/efuse && /home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/components/efuse/efuse_table_gen.py /home/kali/esp-idf-v5.4.5/components/efuse/esp32c3/esp_efuse_table.csv -t esp32c3 --max_blk_len 256 --info
+	cd /home/kali/codes/esp/SmTm/build/bootloader/esp-idf/efuse && /home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/components/efuse/efuse_table_gen.py /home/kali/esp-idf-v5.4.5/components/efuse/esp32c3/esp_efuse_table.csv -t esp32c3 --max_blk_len 256 --info
 
 esp-idf/efuse/CMakeFiles/show-efuse-table.dir/codegen:
 .PHONY : esp-idf/efuse/CMakeFiles/show-efuse-table.dir/codegen

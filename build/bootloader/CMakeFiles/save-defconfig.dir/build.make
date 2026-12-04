@@ -67,8 +67,8 @@ include CMakeFiles/save-defconfig.dir/compiler_depend.make
 include CMakeFiles/save-defconfig.dir/progress.make
 
 CMakeFiles/save-defconfig:
-	/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python /home/kali/esp-idf-v5.4.5/tools/kconfig_new/prepare_kconfig_files.py --list-separator=semicolon --env-file /home/kali/codes/esp/SmTm/build/bootloader/config.env
-	/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python -m kconfgen --list-separator=semicolon --kconfig /home/kali/esp-idf-v5.4.5/Kconfig --sdkconfig-rename /home/kali/esp-idf-v5.4.5/sdkconfig.rename --config /home/kali/codes/esp/SmTm/sdkconfig --env-file /home/kali/codes/esp/SmTm/build/bootloader/config.env --dont-write-deprecated --output savedefconfig /home/kali/esp-idf-v5.4.5/components/bootloader/subproject/sdkconfig.defaults
+	/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python /home/kali/esp-idf-v5.4.5/tools/kconfig_new/prepare_kconfig_files.py --list-separator=semicolon --env-file /home/kali/codes/esp/SmTm/build/bootloader/config.env
+	/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python -m kconfgen --list-separator=semicolon --kconfig /home/kali/esp-idf-v5.4.5/Kconfig --sdkconfig-rename /home/kali/esp-idf-v5.4.5/sdkconfig.rename --config /home/kali/codes/esp/SmTm/sdkconfig --env-file /home/kali/codes/esp/SmTm/build/bootloader/config.env --dont-write-deprecated --output savedefconfig /home/kali/esp-idf-v5.4.5/components/bootloader/subproject/sdkconfig.defaults
 
 CMakeFiles/save-defconfig.dir/codegen:
 .PHONY : CMakeFiles/save-defconfig.dir/codegen

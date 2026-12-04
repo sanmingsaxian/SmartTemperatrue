@@ -67,7 +67,7 @@ include CMakeFiles/merge-bin.dir/compiler_depend.make
 include CMakeFiles/merge-bin.dir/progress.make
 
 CMakeFiles/merge-bin: bootloader
-	cd /home/kali/esp-idf-v5.4.5/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.13_env/bin/python;;/home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py;--chip;esp32c3" -D "SERIAL_TOOL_ARGS=merge_bin;-o;/home/kali/codes/esp/SmTm/build/bootloader/merged-binary.bin;@/home/kali/codes/esp/SmTm/build/bootloader/flash_args" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build/bootloader -P run_serial_tool.cmake
+	cd /home/kali/esp-idf-v5.4.5/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/kali/esp-idf-v5.4.5 -D "SERIAL_TOOL=/home/kali/espidf/python_env/idf5.4_py3.14_env/bin/python;;/home/kali/esp-idf-v5.4.5/components/esptool_py/esptool/esptool.py;--chip;esp32c3" -D "SERIAL_TOOL_ARGS=merge_bin;-o;/home/kali/codes/esp/SmTm/build/bootloader/merged-binary.bin;@/home/kali/codes/esp/SmTm/build/bootloader/flash_args" -D WORKING_DIRECTORY=/home/kali/codes/esp/SmTm/build/bootloader -P run_serial_tool.cmake
 
 CMakeFiles/merge-bin.dir/codegen:
 .PHONY : CMakeFiles/merge-bin.dir/codegen
