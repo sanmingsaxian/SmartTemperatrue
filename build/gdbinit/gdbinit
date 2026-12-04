@@ -1,0 +1,2 @@
+source /home/kali/codes/esp/SmTm/build/gdbinit/symbols
+source /home/kali/codes/esp/SmTm/build/gdbinit/connect
