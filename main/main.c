@@ -1,5 +1,5 @@
 /*
-This is a smart Tm for alittle-tea
+This is a smart thermograph for old-fashioned refrigerators or others
 by ChenhaoZhang
 2262881823@qq.com
 2026.12.3
@@ -40,8 +40,8 @@ by ChenhaoZhang
 //       \|/
 
 
-#define WIFI_SSID              "alittle-tea"
-#define WIFI_PASSWORD          "chen150709"
+#define WIFI_SSID              "your SSID"   //输入你的Wi-Fi ssid
+#define WIFI_PASSWORD          "your PASSWD" //和你的Wi-Fi密码
 #define ALERT_SERVER_URL       "http://192.168.1.1"
 #define ALERT_TEMP_THRESHOLD   (-13.0f)
 #define ALERT_CONSECUTIVE      3
