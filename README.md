@@ -1,6 +1,7 @@
 # SmartTemperature — ESP32-C3 PT100 温度监测与报警
 
-[![Build ESP32-C3 Firmware](https://github.com/sanmingsaxian/SmartTemperatrue/actions/workflows/build.yml/badge.svg)](https://github.com/sanmingsaxian/SmartTemperatrue/actions/workflows/build.yml)
+[![Build ESP32-C3 Firmware](IMG_6195.dng
+)
 
 > 仓库地址：https://github.com/sanmingsaxian/SmartTemperatrue
 
