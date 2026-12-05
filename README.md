@@ -48,6 +48,8 @@
 - **WiFi / HTTP / JSON**：ESP-IDF 原生组件（`esp_wifi`、`esp_http_client`、`cJSON`）
 - **ADC**：`esp_adc/adc_oneshot`
 
+板子的doc：https://oshwhub.com/tenclass01/xmini_c3
+
 ## 本地编译
 
 ```bash
