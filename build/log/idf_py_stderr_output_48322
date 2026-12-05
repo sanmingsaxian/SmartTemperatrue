@@ -1,8 +1,0 @@
-/home/kali/codes/esp/SmTm/main/main.c: In function 'wifi_event_handler':
-/home/kali/codes/esp/SmTm/main/main.c:205:28: warning: unused variable 'ev' [-Wunused-variable]
-  205 |         ip_event_got_ip_t *ev = (ip_event_got_ip_t *)data;
-      |                            ^~
-/home/kali/codes/esp/SmTm/main/main.c: In function 'wifi_init_once':
-/home/kali/codes/esp/SmTm/main/main.c:221:24: warning: unused variable 'cfg' [-Wunused-variable]
-  221 |     wifi_init_config_t cfg = WIFI_INIT_CONFIG_DEFAULT();
-      |                        ^~~
