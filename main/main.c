@@ -43,8 +43,8 @@ by ChenhaoZhang
 #define WIFI_SSID              "your SSID"   //输入你的Wi-Fi ssid
 #define WIFI_PASSWORD          "your PASSWD" //和你的Wi-Fi密码
 #define ALERT_SERVER_URL       "http://192.168.1.1"
-#define ALERT_TEMP_THRESHOLD   (-13.0f)
-#define ALERT_CONSECUTIVE      3
+#define ALERT_TEMP_THRESHOLD   (-13.0f)      //set your temperature
+#define ALERT_CONSECUTIVE      3             //set error limit
 
 #define SLEEP_INTERVAL_US (10ULL * 60 * 10000000ULL)  //10min
 #define DISPLAY_ON_MS 5000                            //lightscreen 5s
