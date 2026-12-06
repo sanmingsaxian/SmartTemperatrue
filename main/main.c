@@ -58,7 +58,7 @@ by ChenhaoZhang
 
 //pt100 just use adc
 //need voltage splitting resister
-#define PT100_ADC_CHANNEL  ADC_CHANNEL_2     //gpio2
+#define PT100_ADC_CHANNEL  ADC_CHANNEL_3     //gpio3
 #define R_FIXED            1000.0f           //voltage splitting resister
 #define V_REF_MV           3300.0f
 
@@ -167,7 +167,7 @@ static void oled_show_temperature(float temp){
     char buf[32];
 
     ssd1306_clear(display_handle);
-    ssd1306_draw_text(display_handle, 0, 0, "PT100", true);
+    ssd1306_draw_text(display_handle, 0, 0, "Temperature ^_^", true);
 
     if (temp < -200.0f || temp > 600.0f){
         snprintf(buf, sizeof(buf), "error");
